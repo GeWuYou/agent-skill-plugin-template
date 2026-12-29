@@ -1,6 +1,7 @@
 {
   "name": "@gewuyou/create-agent-skill-plugin",
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Scaffold and validate portable Agent Skills plugin projects.",
   "type": "module",
   "packageManager": "bun@1.3.14",
